@@ -13,7 +13,7 @@ About Me
 Technical Skills
 - **Languages:** Python, SQL, R
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
-- **Tools:** Excel, Power BI, Git, GitHub
+- **Tools:** Excel, Power BI
 
 Currently Learning
 - Exploratory Data Analysis (EDA)
